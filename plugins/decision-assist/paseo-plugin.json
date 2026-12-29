@@ -1,0 +1,8 @@
+{
+  "id": "decision-assist",
+  "name": "Decision assist",
+  "description": "Asks agents to use their question tools only when your judgment is needed, and lets you hand a question back to them.",
+  "requirements": {
+    "paseo": ">=0.21.5"
+  }
+}

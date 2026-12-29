@@ -1,0 +1,39 @@
+{
+  "name": "paseo-decision-assist",
+  "version": "0.1.0",
+  "files": [
+    "paseo-plugin.json",
+    "OVERVIEW.md",
+    "README.md",
+    "CHANGELOG.md",
+    "index.client.tsx",
+    "index.server.ts",
+    "client/",
+    "server/",
+    "shared/",
+    "LICENSE"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@getpaseo/plugin": "0.21.5",
+    "@tanstack/react-query": "^5.90.11",
+    "@types/node": "^22.12.0",
+    "@types/react": "~19.2.0",
+    "react": "19.1.0",
+    "react-native": "0.81.5",
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.4",
+    "zod": "^4.4.3"
+  },
+  "description": "Asks agents to use their question tools only when your judgment is needed, and lets you hand a question back to them.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/961853266hyt/paseo-plugins.git",
+    "directory": "plugins/decision-assist"
+  },
+  "type": "module"
+}
