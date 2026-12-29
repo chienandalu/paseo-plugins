@@ -4,7 +4,7 @@ Plugins for [Paseo](https://paseo.sh), one per directory under `plugins/`.
 
 | Plugin | What it does | Downloads |
 | --- | --- | --- |
-| [Prompt suggestions](plugins/prompt-suggestions) | Predicts your next prompt after each agent turn. Tab accepts it on web and desktop; phones get a tap-to-send card. Needs the Claude Code CLI on the daemon host. | [![npm downloads](https://img.shields.io/npm/dt/paseo-prompt-suggestions)](https://www.npmjs.com/package/paseo-prompt-suggestions) |
+| [Prompt suggestions](plugins/prompt-suggestions) | Predicts your next prompt after each agent turn. Tab accepts it on web and desktop; phones get a tap-to-send card. Predicts with the provider and model you choose. | [![npm downloads](https://img.shields.io/npm/dt/paseo-prompt-suggestions)](https://www.npmjs.com/package/paseo-prompt-suggestions) |
 | [Decision assist](plugins/decision-assist) | Asks agents to use their question tools only when your judgment is needed, and lets you hand a question back to them. Not published yet. |  |
 | [Better btw](plugins/better-btw) | Claude Code's `/btw`: ask about an agent's conversation without interrupting it; the answer never enters its history. Needs the Claude Code CLI on the daemon host. | [![npm downloads](https://img.shields.io/npm/dt/paseo-better-btw)](https://www.npmjs.com/package/paseo-better-btw) |
 | [Image markup](plugins/image-markup) | Annotate a chat image with pen, arrows, boxes, text, blur and crop, then add it to your message. Web and desktop app. | [![npm downloads](https://img.shields.io/npm/dt/paseo-image-markup)](https://www.npmjs.com/package/paseo-image-markup) |
