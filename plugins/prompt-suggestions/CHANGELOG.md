@@ -2,9 +2,24 @@
 
 ## [Unreleased]
 
+### Added
+
+- Added a choice of provider, model and reasoning level for predictions: Claude Code, Codex, OpenCode, custom providers built on them and, if allowed, any other provider through a helper agent.
+- Added the `/suggest` command and a Command Center entry to ask for a suggestion at any time.
+- Added settings for custom instructions, language, context size, timeout, hourly limit, automatic suggestions, subagents, excluded providers and directories, and keeping conversations on their own provider.
+
+### Changed
+
+- Raised the minimum Paseo version to 0.21.5.
+- Changed predictions to pause while you are writing a message.
+
 ### Fixed
 
 - Fixed predictions spending hundreds of thinking tokens on recent Haiku models.
+
+### Security
+
+- Added masking of common credential formats before a conversation is sent.
 
 ## 0.3.0
 
