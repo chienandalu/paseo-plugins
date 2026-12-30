@@ -1,5 +1,15 @@
 # Changelog
 
+## [Unreleased]
+
+### Changed
+
+- Changed the required Claude Code CLI to 2.1.47 or later; older versions fail every prediction.
+
+### Fixed
+
+- Fixed predictions spending hundreds of thinking tokens on recent Haiku models ([#15](https://github.com/961853266hyt/paseo-plugins/pull/15), thanks [@chienandalu](https://github.com/chienandalu))
+
 ## 0.3.0
 
 - On Paseo 0.13 and later the plugin follows the app's language, in English or Simplified
@@ -50,3 +60,5 @@ First release.
 - iOS, Android and phone-sized web: shows a card below the last reply with Send and Copy.
 - The suggestion disappears when the agent's next turn starts, or when it is closed or archived.
 - Logs every outcome, including the model's reply when no suggestion is shown, to the plugin log.
+
+[Unreleased]: https://github.com/961853266hyt/paseo-plugins/compare/prompt-suggestions-v0.3.0...HEAD
