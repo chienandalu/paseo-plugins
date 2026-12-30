@@ -6,7 +6,7 @@
 
 ## 准备工作
 
-需要 Paseo 0.21.5 或更高版本，并且 daemon 所在机器上装有用于生成建议的提供方 CLI，且已按 Paseo 的方式登录。
+需要 Paseo 0.21.5 或更高版本，并且 daemon 所在机器上装有用于生成建议的提供方 CLI，且已按 Paseo 的方式登录。Claude Code 需为 2.1.47 或更高版本。
 
 默认使用 Claude Code 上的 Claude Haiku。也可以换成其他提供方和模型，以节省额度：
 

@@ -6,7 +6,7 @@ After each turn, suggestions start from the second exchange of a conversation an
 
 ## Setup
 
-Requires Paseo 0.21.5 or later and, on the daemon host, the CLI of the provider that writes the suggestions, installed and signed in as Paseo already uses it.
+Requires Paseo 0.21.5 or later and, on the daemon host, the CLI of the provider that writes the suggestions, installed and signed in as Paseo already uses it. Claude Code must be 2.1.47 or later.
 
 By default that is Claude Haiku through Claude Code, whichever agent you are talking to. Choose another provider and model to spend fewer credits, or none of your Claude usage:
 
