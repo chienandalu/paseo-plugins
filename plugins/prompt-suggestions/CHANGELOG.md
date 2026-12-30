@@ -11,11 +11,12 @@
 ### Changed
 
 - Raised the minimum Paseo version to 0.21.5.
+- Changed the required Claude Code CLI to 2.1.47 or later; older versions fail every prediction.
 - Changed predictions to pause while you are writing a message.
 
 ### Fixed
 
-- Fixed predictions spending hundreds of thinking tokens on recent Haiku models.
+- Fixed predictions spending hundreds of thinking tokens on recent Haiku models ([#15](https://github.com/961853266hyt/paseo-plugins/pull/15), thanks [@chienandalu](https://github.com/chienandalu))
 
 ### Security
 
